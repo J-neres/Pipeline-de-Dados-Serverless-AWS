@@ -35,7 +35,7 @@
 </p>
 
 
-**Legenda:** 🟨 origem · 🟩 armazenamento · 🟪 processamento · 🩷 catálogo · 🟦 consulta · 🟥 segurança
+**Legenda:** 🟨 origem · 🟩 armazenamento · 🟪 processamento · 🟧 catálogo · 🟦 consulta · 🟥 segurança
 
 ---
 
