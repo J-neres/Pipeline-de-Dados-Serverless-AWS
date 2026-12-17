@@ -31,7 +31,7 @@
 ## 🗺️ Arquitetura
 
 <p align="center">
-  <img src="docs/arquitetura.svg" alt="Diagrama da arquitetura: CSV, Amazon S3, AWS Glue, Data Catalog e Amazon Athena, com AWS IAM controlando o acesso" width="100%">
+  <img src="docs/arquitetura.png" alt="Diagrama da arquitetura: CSV, Amazon S3, AWS Glue, Data Catalog e Amazon Athena, com AWS IAM controlando o acesso" width="100%">
 </p>
 
 
